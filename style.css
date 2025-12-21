@@ -527,3 +527,81 @@ section{
     font-size: 20px;
     color: var(--main-color);
 }
+@media (max-width: 768px) {
+    html {
+        font-size: 50%;
+    }
+    .header {
+        padding: 1.5rem 5%;
+        height: auto;
+        flex-direction: column;
+        gap: 1rem;
+    }
+    .logo {
+        font-size: 2.5rem;
+        margin-bottom: 0.5rem;
+    }
+    .navbar a {
+        font-size: 2rem;
+        margin-left: 1.5rem;
+        padding: 7px;
+    }
+   
+    .home-content h1 {
+        font-size: 5rem;
+        margin-left: 0;
+        text-align: center;
+    }
+    .home-content h3 {
+        font-size: 2.5rem;
+        margin-left: 0;
+        text-align: center;
+    }
+    .home-img img {
+        width: 180px;
+        top: 1rem;
+    }
+    .about {
+        flex-direction: column;
+        gap: 2rem;
+        margin-top: 15%;
+    }
+    .about-content {
+        margin-left: 0;
+        margin-top: 2rem;
+    }
+    .about-content h2 {
+        font-size: 3rem;
+        text-align: center;
+    }
+    .about-content h3 {
+        font-size: 2rem;
+        text-align: center;
+    }
+    .about-content p {
+        font-size: 1.6rem;
+    }
+    .about-img{
+    margin-right: 90%;
+    margin-top: 100%;
+}
+    .albums {
+        padding: 2rem;
+    }
+    .album {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+    .Contact form {
+        width: 90%;
+    }
+    .footer .social-media a {
+        width: 35px;
+        height: 35px;
+        font-size: 20px;
+        line-height: 35px;
+    }
+    .footer ul li {
+        padding: 0 5px;
+    }
+}
