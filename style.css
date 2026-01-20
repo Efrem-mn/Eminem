@@ -373,6 +373,95 @@ section{
     align-content: baseline;
     padding: 5em;
 }
+.album1 .img{
+    margin-top: -2%;
+}
+.album1 .img img{
+    width: 60px;
+    margin-left: 10%;
+    border-radius: 50%;
+}
+.album1 .img1{
+    margin-top: -2%;
+}
+.album1 .img1 img{
+    width: 60px;
+    margin-left: 10%;
+    border-radius: 50%;
+}
+.album1 .img2{
+    margin-top: -2%;
+}
+.album1 .img2 img{
+    width: 60px;
+    margin-left: 10%;
+    border-radius: 50%;
+}
+.album1 .img3{
+    margin-top: -2%;
+}
+.album1 .img3 img{
+    width: 60px;
+    margin-left: 10%;
+    border-radius: 50%;
+}
+.album1 .img4{
+    margin-top: -2%;
+}
+.album1 .img4 img{
+    width: 60px;
+    margin-left: 10%;
+    border-radius: 50%;
+}
+.album1 .img5{
+    margin-top: -2%;
+}
+.album1 .img5 img{
+    width: 60px;
+    margin-left: 10%;
+    border-radius: 50%;
+}
+.album1 .img6{
+    margin-top: -2%;
+}
+.album1 .img6 img{
+    width: 60px;
+    margin-left: 10%;
+    border-radius: 50%;
+}
+.album1 .img7{
+    margin-top: -2%;
+}
+.album1 .img7 img{
+    width: 60px;
+    margin-left: 10%;
+    border-radius: 50%;
+}
+.album1 .img8{
+    margin-top: -2%;
+}
+
+.album1 .img8 img{
+    width: 60px;
+    margin-left: 10%;
+    border-radius: 50%;
+}
+.album1 .img9{
+    margin-top: -2%;
+}
+.album1 .img9 img{
+    width: 60px;
+    margin-left: 10%;
+    border-radius: 50%;
+}
+.album1 .img10{
+    margin-top: -2%;
+}
+.album1 .img10 img{
+    width: 60px;
+    margin-left: 10%;
+    border-radius: 50%;
+}
 .list h2{
     font-size: 2.7rem;
     font-weight: 700;
